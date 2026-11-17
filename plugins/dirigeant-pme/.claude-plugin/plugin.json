@@ -1,0 +1,12 @@
+{
+  "name": "dirigeant-pme",
+  "version": "1.0.0",
+  "description": "Skills pour dirigeants de PME : prospection, objections, propositions, réunions, priorités, LinkedIn, SEO, CRM, diagnostic IA, ROI, cybersécurité, Odoo, audit de code.",
+  "author": {
+    "name": "Pierre Legrand",
+    "url": "https://augmenter.pro/auteur/pierre-legrand"
+  },
+  "homepage": "https://augmenter.pro/prompts",
+  "repository": "https://github.com/Pi3r2Dev/prompts-dirigeant-pme",
+  "license": "MIT"
+}

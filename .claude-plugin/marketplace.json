@@ -1,0 +1,15 @@
+{
+  "name": "augmenter-pro",
+  "description": "Skills d'augmenter.PRO pour dirigeants de PME, en français.",
+  "owner": {
+    "name": "Pierre Legrand",
+    "url": "https://augmenter.pro/auteur/pierre-legrand"
+  },
+  "plugins": [
+    {
+      "name": "dirigeant-pme",
+      "source": "./plugins/dirigeant-pme",
+      "description": "Skills pour dirigeants de PME : prospection, objections, propositions, réunions, priorités, LinkedIn, SEO, CRM, diagnostic IA, ROI, cybersécurité, Odoo, audit de code."
+    }
+  ]
+}
