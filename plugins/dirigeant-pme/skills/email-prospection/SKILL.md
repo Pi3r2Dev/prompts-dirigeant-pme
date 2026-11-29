@@ -1,6 +1,6 @@
 ---
 name: email-prospection
-description: "Rédige un email de prospection B2B court (50 et 80 mots) qui part de la douleur du prospect, avec une preuve et un seul appel à l'action. À utiliser quand un dirigeant de PME veut écrire à un prospect froid, relancer un contact ou préparer une séquence de prospection."
+description: "Rédige un email de prospection B2B court (de 50 à 80 mots) qui part de la douleur du prospect, avec une preuve et un seul appel à l'action. À utiliser quand un dirigeant de PME veut écrire à un prospect froid, relancer un contact ou préparer une séquence de prospection."
 ---
 
 # Email de prospection B2B personnalisé
